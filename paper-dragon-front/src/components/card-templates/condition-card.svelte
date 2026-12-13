@@ -1,9 +1,9 @@
 <script lang="ts">
   import Attributes from "../attributes/attributes.svelte";
-  import { CardTemplates, type AttackCardData } from "./card-templates.type";
+  import { CardTemplates, type ConditionCardData } from "./card-templates.type";
 
-  export let data: ConditionCard = {
-    template: CardTemplates.attack,
+  export let data: ConditionCardData = {
+    template: CardTemplates.condition,
     name: "name",
     id: "id",
     type: "type",

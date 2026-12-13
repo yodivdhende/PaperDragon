@@ -6,6 +6,7 @@
     template: CardTemplates.attack,
     name: "name",
     id: "id",
+    image: "",
     type: "type",
     kost: "kost",
     effect: "effect",

@@ -25,3 +25,11 @@ dist-ssr
 
 src/config/api-keys.ts
 
+
+.svelte-kit
+build
+data
+.env
+.env.*
+!.env.example
+*.json.key

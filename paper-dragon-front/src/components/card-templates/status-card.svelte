@@ -6,7 +6,6 @@
     name: "name",
     image: "test",
     id: "id",
-    type: "type",
     effect: "effect",
   };
 </script>

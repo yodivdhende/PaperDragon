@@ -6,6 +6,7 @@
     template: CardTemplates.item,
     name: "name",
     id: "id",
+    image: "",
     type: "type",
     kost: "kost",
     effect: "effect",

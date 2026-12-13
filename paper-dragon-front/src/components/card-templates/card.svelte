@@ -1,31 +1,31 @@
 <script lang="ts">
-  import { CardTemplates } from "./card-templates.type";
+  import { CardTemplates, type CardData } from "./card-templates.type";
   import AttackCard from "./attack-card.svelte";
   import ManeuverCard from "./maneuver-card.svelte";
   import ItemCard from "./item-card.svelte";
   import StatusCard from "./status-card.svelte";
   import ConditionCard from "./condition-card.svelte";
-  import ActionBack from "./action-back-card.svelte";
   import ActionBackCard from "./action-back-card.svelte";
 
-  export let card = {
+  export let card: CardData = {
     template: CardTemplates.actionBack,
+    kost: "",
   };
 </script>
 
 <main>
   {#if card.template === CardTemplates.actionBack}
-    <ActionBackCard></ActionBackCard>
+    <ActionBackCard data={card} />
   {:else if card.template === CardTemplates.attack}
-    <AttackCard></AttackCard>
+    <AttackCard data={card} />
   {:else if card.template === CardTemplates.maneuver}
-    <ManeuverCard></ManeuverCard>
+    <ManeuverCard data={card} />
   {:else if card.template === CardTemplates.item}
-    <ItemCard></ItemCard>
+    <ItemCard data={card} />
   {:else if card.template === CardTemplates.status}
-    <StatusCard></StatusCard>
+    <StatusCard data={card} />
   {:else if card.template === CardTemplates.condition}
-    <ConditionCard></ConditionCard>
+    <ConditionCard data={card} />
   {/if}
 </main>
 
